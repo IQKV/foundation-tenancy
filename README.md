@@ -1,6 +1,6 @@
 # Foundation Tenancy 📋
 
-Shared tenancy components for IQKV microservices, including tenant context management, MyBatis schema interception, and Liquibase migration runner.
+Shared tenancy components for iQ Key Value microservices, including tenant context management, MyBatis schema interception, and Liquibase migration runner.
 
 ## Quick Links
 
